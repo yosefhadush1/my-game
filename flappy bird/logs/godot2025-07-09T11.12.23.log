@@ -1,0 +1,15 @@
+Godot Engine v4.2.1.stable.official.b09f793f5 - https://godotengine.org
+OpenGL API 3.3.14822 Core Profile Forward-Compatible Context 20.50.30 27.20.15030.19 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon R7 M370
+ 
+1
+i call it
+1
+out of border
+2
+i call it
+i call it
+1
+USER WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2208)
+USER ERROR: Resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:493)
